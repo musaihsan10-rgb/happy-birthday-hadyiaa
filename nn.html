@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Hadyia</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #ffc2d8, #ffe6f0);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#4d2c3d;
+}
+
+/* Floating Balloons */
+.balloon{
+    position:fixed;
+    bottom:-120px;
+    width:60px;
+    height:80px;
+    border-radius:50%;
+    opacity:0.8;
+    z-index:1;
+    animation: floatUp linear infinite;
+}
+
+.balloon::after{
+    content:"";
+    position:absolute;
+    width:2px;
+    height:70px;
+    background:#777;
+    left:50%;
+    top:80px;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-130vh);
+    }
+}
+
+.container{
+    position:relative;
+    z-index:10;
+    max-width:900px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.95);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+h1{
+    text-align:center;
+    color:#d63384;
+    font-size:clamp(2rem,5vw,4rem);
+    margin-bottom:20px;
+}
+
+h2{
+    text-align:center;
+    color:#b02a6b;
+    margin-bottom:30px;
+    font-weight:500;
+}
+
+p{
+    font-size:1.15rem;
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+.signature{
+    text-align:center;
+    margin-top:35px;
+    font-size:1.4rem;
+    color:#d63384;
+    font-weight:bold;
+}
+
+.section{
+    margin-top:35px;
+}
+
+@media(max-width:768px){
+    .card{
+        padding:25px;
+    }
+
+    p{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="balloon" style="left:5%;background:#ff6b9a;animation-duration:12s;"></div>
+<div class="balloon" style="left:20%;background:#ffb703;animation-duration:10s;"></div>
+<div class="balloon" style="left:40%;background:#6ec6ff;animation-duration:14s;"></div>
+<div class="balloon" style="left:60%;background:#ff8fab;animation-duration:11s;"></div>
+<div class="balloon" style="left:80%;background:#8e7dff;animation-duration:13s;"></div>
+
+<div class="container">
+    <div class="card">
+
+        <h1>Happy Birthday Hadyia</h1>
+
+        <h2>Wishing You a Day Filled With Happiness and Beautiful Memories</h2>
+
+        <p>
+            Dear Hadyia,
+            today is a celebration of the wonderful person you are.
+            May this special day bring you happiness, peace, laughter,
+            and countless beautiful moments that stay with you for years to come.
+        </p>
+
+        <p>
+            You have a unique way of bringing warmth and positivity wherever you go.
+            Your kindness, strength, and wonderful personality make you truly special.
+            Everyone who knows you is fortunate to have you in their life.
+        </p>
+
+        <div class="section">
+            <p>
+                As another year begins, may it be filled with exciting opportunities,
+                memorable adventures, success in everything you pursue, and endless reasons to smile.
+                May every day bring you closer to your dreams and surround you with people who care about you.
+            </p>
+
+            <p>
+                Birthdays come once a year, but the happiness, kindness, and joy you bring to others
+                deserve to be celebrated every day. Take time to enjoy every moment and make wonderful memories.
+            </p>
+        </div>
+
+        <div class="section">
+            <p>
+                Thank you for being such an amazing person.
+                May this birthday mark the beginning of a fantastic year full of happiness,
+                good health, success, and unforgettable moments.
+            </p>
+        </div>
+
+        <div class="signature">
+            Best Wishes on Your Special Day
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
